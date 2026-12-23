@@ -1,12 +1,12 @@
 {
   "heartbeat": {
     "last_dispatch": "2026-12-23T15:59:15Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-23T08:41:47Z",
-    "total_runs": 1692,
+    "last_status": "failed",
+    "last_failed": "2026-12-23T15:59:33Z",
+    "total_runs": 1693,
     "total_successes": 0,
-    "total_failures": 1692,
-    "consecutive_failures": 1692,
+    "total_failures": 1693,
+    "consecutive_failures": 1693,
     "success_rate": 0,
     "last_error": "nset\":0},\"started_in_background\":0,\"max_depth\":0,\"spawned_by_subagents\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0"
   }
